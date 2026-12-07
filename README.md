@@ -6,8 +6,6 @@ Instead of another CRUD app, this project implements the actual data structures 
 a **SHA-256 content-addressable object store**, **Merkle trees**, a **commit DAG** and
 **LCS-based diffs**. It is a DSA project you can demo in two minutes and explain for twenty.
 
-[![Java CI](https://github.com/Sai2-max/minigit-java/actions/workflows/build.yml/badge.svg)](https://github.com/Sai2-max/minigit-java/actions/workflows/build.yml)
-
 ## Features
 
 - `init`, `hash-object`, `cat-file`, `write-tree`, `ls-tree`
